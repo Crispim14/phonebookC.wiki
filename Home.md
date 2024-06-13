@@ -10,6 +10,6 @@ Facilitar a adição, edição, exclusão e consulta de contatos.
 
 Para visualizar a documentação, consulte os seguintes tópicos:
 
-Arquitetura: Para informações sobre a estrutura do software.  
-Tecnologias: Para detalhes sobre as tecnologias e licenças utilizadas.  
-Documentação: Para visualização dos requisitos e outras informações relacionadas ao sistema.
+[Arquitetura](https://github.com/Crispim14/phonebookC/wiki/Arquitetura): Para informações sobre a estrutura do software.  
+[Tecnologias](https://github.com/Crispim14/phonebookC/wiki/Tecnologias): Para detalhes sobre as tecnologias e licenças utilizadas.  
+[Documentação](https://github.com/Crispim14/phonebookC/wiki/Documenta%C3%A7%C3%A3o): Para visualização dos requisitos e outras informações relacionadas ao sistema.
