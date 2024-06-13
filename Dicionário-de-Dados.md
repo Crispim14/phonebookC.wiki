@@ -11,4 +11,8 @@ Email: Representa o e-mail do contato. Deve ter entre 10 e 100 caracteres, conte
 Endereço: Representa o endereço do contato. Pode ter até 100 caracteres.  
   
 ## Exemplo de Dados  
-![image](https://github.com/Crispim14/phonebookC/assets/132013854/59d177a4-4719-4d7f-9744-8396507eeab9)
+![image](https://github.com/Crispim14/phonebookC/assets/132013854/59d177a4-4719-4d7f-9744-8396507eeab9)  
+  
+## Observações
+* Todos os campos são obrigatórios exceto o Email e o Endereço, que podem ser deixados em branco.  
+* O campo "Telefone" deve ser validado para conter apenas números e ter o comprimento correto.  
