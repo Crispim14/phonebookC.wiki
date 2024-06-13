@@ -6,7 +6,7 @@ A base de dados do sistema não utiliza um SGBD tradicional. Todas as informaç�
   
 ## Descrição dos Campos  
 Nome: Representa o nome do contato. Deve ter entre 1 e 100 caracteres.  
-Telefone: Representa o número de telefone do contato. Deve conter de 10 a 15 caracteres numéricos.  
+Telefone: Representa o número de telefone do contato. 
 Email: Representa o e-mail do contato. Deve ter entre 10 e 100 caracteres, contendo pelo menos um @ e um domínio como .com.  
 Endereço: Representa o endereço do contato. Pode ter até 100 caracteres.  
   
